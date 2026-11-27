@@ -1,0 +1,5 @@
+Telethon>=1.30
+tqdm
+ocrmypdf
+pdftotext
+regex
